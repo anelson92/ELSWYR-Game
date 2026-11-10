@@ -1,0 +1,16 @@
+{
+    "id": "room_2",
+    "name": "Clearing",
+    "description": "You lift yourself off the ground and begin towards the thorny path. After a bit of walking, you come upon a clearing in the forest in which a stalky plant with seeds is growing. It glows faintly in a barely perceivable way. It makes you feel uneasy to gaze at but you can't look away. Which path do you choose?",
+    "weather effects": {},
+    "choices": [
+        {
+            "text": "To your north, the path continues.",
+            "next_room": "ending"
+        },
+        {
+            "text": "To your east, there is a another smaller path that has clearly been travelled recently.",
+            "next_room": "ending"
+        }
+    ]
+}

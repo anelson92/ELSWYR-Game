@@ -1,0 +1,15 @@
+{
+    "id": "room_1",
+    "name": "Tavern",
+    "description": "You lift yourself off the ground and begin towards the marked path. The sign bears markings that you do not understand but it brings you comfort in thinking it will lead somewhere important. After a while,  you reach a small, dimly lit tavern. It smells of roasted meat but with a faint whiff of something rotten. Do you go inside to warm yourself or do you pass up the opportunity for a meal and trek on?",
+    "weather effects": {},
+    "choices": [
+        { "text": "Go inside the tavern.",
+        "next_room": "ending"
+        },
+        {
+        "text": "Continue on.",
+        "next_room": "ending"
+        }
+    ]
+}

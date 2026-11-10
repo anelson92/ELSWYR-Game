@@ -1,0 +1,16 @@
+{
+    "id": "entrance",
+    "name": "Meadow",
+    "description": "You blink awake slowly to find yourself in a meadow alive with dusty-colored blooms blanketed by a calm sky and insects fluttering from stalk to stalk.",
+    "weather effects": {},
+    "choices": [
+        {
+            "text": "To your north, there is a thorny opening to a wooded area that feels familiar.",
+            "next_room": "room_2"
+        },
+        {
+            "text": "To your east, there is a marked path that looks well travelled.",
+            "next_room": "room_2"
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "id": "ending",
+    "name": "Waking up...",
+    "description": "You jolt awake to realize you're drenched in sweat and at home in your bed...it was all a fantastic vision experienced in your sleep.",
+    "weather effects": {},
+    "choices": [
+        {
+            "text": "Start game over.",
+            "next_room": "entrance"
+        }
+    ]
+}
