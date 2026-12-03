@@ -10,7 +10,8 @@
         },
         {
             "text": "To your east, there is a marked path that looks well travelled.",
-            "next_room": "room_2"
+            "next_room": "room_1"
         }
+        
     ]
 }
