@@ -278,11 +278,7 @@ Potential future improvements include:
 ## Author
 
 Amanda Nelson
-
-Oregon State University  
-Computer Science  
-CS361 — Software Engineering I
-
+Chris Bonacore (Weather Microservice architecture, thank you Chris!)
 ---
 
 *Make your choices wisely...and look to the sky: it could save your life!*
