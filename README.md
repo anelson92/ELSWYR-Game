@@ -279,6 +279,7 @@ Potential future improvements include:
 
 Amanda Nelson
 Chris Bonacore (Weather Microservice architecture, thank you Chris!)
+
 ---
 
 *Make your choices wisely...and look to the sky: it could save your life!*
