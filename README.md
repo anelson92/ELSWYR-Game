@@ -278,7 +278,7 @@ Potential future improvements include:
 ## Author
 
 Amanda Nelson
-Chris Bonacore (Weather Microservice architecture, thank you Chris!)
+& Chris Bonacore (Weather Microservice architecture, thank you Chris!)
 
 ---
 
